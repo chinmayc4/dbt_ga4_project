@@ -1,0 +1,24 @@
+version: 2
+
+sources:
+  - name: crm
+    database: GA4_PROJECT
+    schema: RAW_CRM
+    tables:
+      - name: CRM_USERS
+        columns:
+          - name: user_id
+            description: "The primary key for the model"
+            data_tests:
+              - unique
+              - not_null
+          - name: email
+            data_tests:
+              - not_null              
+          - name: signup_date
+            data_tests:
+              - not_null
+              
+                            
+      - name: CRM_USER_ACTIVITY
+

@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: erp 
+    database: GA4_PROJECT
+    schema: RAW_ERP
+    tables:
+      - name: ERP_FEES
+      - name: ERP_FRAUD_SIGNALS
+      - name: ERP_MERCHANTS
+      - name: ERP_REFUNDS
+      - name: ERP_TRANSACTIONS
