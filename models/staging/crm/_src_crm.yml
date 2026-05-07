@@ -21,4 +21,14 @@ sources:
               
                             
       - name: CRM_USER_ACTIVITY
+        columns:
+          - name: event_id
+            description: "Unique key for CRM_USER_ACTIVITY"
+            data_tests:
+              - unique
+              - not_null
+      
+          
+      
+          
 

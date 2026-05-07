@@ -6,7 +6,38 @@ sources:
     schema: RAW_ERP
     tables:
       - name: ERP_FEES
+        columns:
+          - name: txn_id
+            data_tests:
+              - unique
+              - not_null
+
       - name: ERP_FRAUD_SIGNALS
+        columns:
+          - name: txn_id
+            data_tests:
+              - unique
+              - not_null
+              
       - name: ERP_MERCHANTS
+        columns:
+          - name: merchant_id
+            data_tests:
+              - unique              
+              - not_null
+              
+
       - name: ERP_REFUNDS
+        columns:
+          - name: refund_id
+            data_tests:
+              - unique
+              - not_null
+              
       - name: ERP_TRANSACTIONS
+        columns:
+          - name: txn_id
+            data_tests:
+              - unique
+              - not_null
+              
